@@ -1,0 +1,20 @@
+version = 1
+revision = 3
+requires-python = ">=3.11"
+
+[[package]]
+name = "pechatools"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "pyewts" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "pyewts" }]
+
+[[package]]
+name = "pyewts"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/f9/bb/51707e7f19b78b55b59eed66c5fa83b89786c30b346dea71dfecffb122a5/pyewts-0.2.0.tar.gz", hash = "sha256:6fb7b4e1abcb7b98d57d48d2fbc0ad0acc45d3d86341c059d1884ca26c924ee0", size = 18236, upload-time = "2022-11-22T08:05:34.08Z" }

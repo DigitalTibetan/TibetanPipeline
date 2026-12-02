@@ -1,0 +1,25 @@
+[project]
+name = "pechatools"
+version = "0.1.0"
+description = "Publication-grade Tibetan woodblock pecha and modern book typesetting engine via Typst"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+    { name = "pechatools contributors & Antigravity" },
+]
+keywords = ["tibetan", "pecha", "typst", "typesetting", "woodblock", "bdrc"]
+dependencies = [
+    "pyewts",
+]
+
+[project.scripts]
+pecha-typeset = "pechatools.cli:main"
+pecha-corpus = "pechatools.corpus:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv.extra-build-dependencies]
+pyewts = ["setuptools<80"]

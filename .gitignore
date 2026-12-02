@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.tmp
+
+# Immutable source inputs (per-source / unknown licenses, kept external)
+inputs/
+
+# Generated pipeline outputs (reproducible, case-by-case licenses)
+outputs/
+
+# Private research & lineage-restricted materials (if managed separately)
+research/

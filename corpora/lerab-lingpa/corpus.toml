@@ -1,0 +1,23 @@
+[corpus]
+id = "lerab-lingpa"
+title = "Collected Works of Tertön Sogyal Lerab Lingpa (Gter Chos)"
+author = "Tertön Sogyal Lerab Lingpa (1856–1926)"
+concordance_title = "Concordance of Tertön Sogyal Lerab Lingpa's Works to TBRC W21810 Woodblock Edition"
+primary_witness = "TBRC W21810 (19th-century Nyag-rong blockprints, HH Dilgo Khyentse Rinpoche library)"
+reprint = "1985 Bylakuppe reprint by HH Dilgo Khyentse Rinpoche & HH Penor Rinpoche"
+workspace_root = "../.."
+font_dir = "../../fonts/dakini-script"
+
+[paths]
+# Immutable inputs (resolved relative to this file)
+pdf_dir = "../../inputs/lerab-lingpa/Lerab Lingpa PDF digital"
+doc_dir = "../../inputs/lerab-lingpa/Lerab Lingpa - ལས་རབ་གླིང་པ་/གཏེར་ཆེན་ལས་རབ་གླིང་པ - Not converted"
+outline = "../../inputs/lerab-lingpa/Lerab Lingpa woodblock terdzö  - las rab gling pa'i gter chos - TBRC W21810/LLoutline.txt"
+
+# Pipeline outputs (gitignored; reproducible from inputs + tools)
+markdown_dir = "../../outputs/lerab-lingpa/01_markdown"
+markdown_texts = "../../outputs/lerab-lingpa/01_markdown/texts"
+dakini_catalog = "../../outputs/lerab-lingpa/01_markdown/dakini_catalog.json"
+concordance_json = "../../outputs/lerab-lingpa/02_concordance/concordance.json"
+concordance_md = "../../outputs/lerab-lingpa/02_concordance/concordance_summary.md"
+editions_dir = "../../outputs/lerab-lingpa/05_editions"
