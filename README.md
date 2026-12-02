@@ -96,3 +96,11 @@ uv run python fonts/dakini-script/src/build_dakini_font.py
 # Outputs: fonts/dakini-script/DakiniScript-Regular.otf
 # Pass --install to also copy to ~/.local/share/fonts and run fc-cache
 ```
+
+---
+
+## License
+
+- **Pipeline & Tools (`tools/*`):** Licensed under the [MIT License](LICENSE) (see also per-package `LICENSE` files in `tools/`).
+- **Dakini Script Font (`fonts/dakini-script/*`):** Licensed under the [SIL Open Font License 1.1](fonts/dakini-script/OFL.txt).
+- **Corpora Inputs & Outputs (`inputs/*`, `outputs/*`, `research/*`):** Gitignored; governed by per-source archival and lineage restrictions.
