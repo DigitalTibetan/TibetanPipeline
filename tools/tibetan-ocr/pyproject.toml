@@ -1,0 +1,45 @@
+[project]
+name = "tibetan-ocr"
+version = "0.1.0"
+description = "Pluggable Tibetan woodblock and manuscript OCR engine (BDRC Yigdzin & ONNX backends)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=1.24.0",
+    "pillow>=10.0.0",
+    "numpy>=1.26.0",
+    "huggingface-hub>=0.25.0",
+    "pyewts",
+]
+
+[project.optional-dependencies]
+onnx = [
+    "onnxruntime-gpu>=1.19.0",
+    "opencv-python-headless>=4.10.0",
+    "scipy>=1.13.0",
+]
+yigdzin = [
+    "torch>=2.5.0",
+    "torchvision>=0.20.0",
+    "transformers>=5.15.0",
+    "accelerate>=1.0.0",
+]
+bench = [
+    "rapidfuzz>=3.9.0",
+]
+all = [
+    "tibetan-ocr[onnx,yigdzin,bench]",
+]
+
+[project.scripts]
+tibetan-ocr = "tibetan_ocr.cli:main"
+tibetan-ocr-bench = "tibetan_ocr.benchmark:main"
+tibetan-ocr-compare = "tibetan_ocr.compare:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.uv.extra-build-dependencies]
+pyewts = ["setuptools<80"]

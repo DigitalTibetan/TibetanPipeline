@@ -9,21 +9,29 @@ dependencies = [
     "pechatools",
     "tiblegenc",
     "tibetan-concordance",
+    "tibetan-ocr",
     "fonttools>=4.64.0",
     "pillow>=10.0.0",
 ]
+
+[project.optional-dependencies]
+ocr-onnx = ["tibetan-ocr[onnx]"]
+ocr-yigdzin = ["tibetan-ocr[yigdzin]"]
+ocr-all = ["tibetan-ocr[all]"]
 
 [tool.uv.workspace]
 members = [
     "tools/pechatools",
     "tools/tiblegenc",
     "tools/tibetan-concordance",
+    "tools/tibetan-ocr",
 ]
 
 [tool.uv.sources]
 pechatools = { workspace = true }
 tiblegenc = { workspace = true }
 tibetan-concordance = { workspace = true }
+tibetan-ocr = { workspace = true }
 pyewts = { git = "https://github.com/OpenPecha/pyewts" }
 
 [tool.uv.extra-build-dependencies]

@@ -13,6 +13,7 @@ font_dir = "../../fonts/dakini-script"
 pdf_dir = "../../inputs/lerab-lingpa/Lerab Lingpa PDF digital"
 doc_dir = "../../inputs/lerab-lingpa/Lerab Lingpa - ལས་རབ་གླིང་པ་/གཏེར་ཆེན་ལས་རབ་གླིང་པ - Not converted"
 outline = "../../inputs/lerab-lingpa/Lerab Lingpa woodblock terdzö  - las rab gling pa'i gter chos - TBRC W21810/LLoutline.txt"
+woodblock_dir = "../../inputs/lerab-lingpa/Lerab Lingpa woodblock terdzö  - las rab gling pa'i gter chos - TBRC W21810"
 
 # Pipeline outputs (gitignored; reproducible from inputs + tools)
 markdown_dir = "../../outputs/lerab-lingpa/01_markdown"
@@ -20,4 +21,18 @@ markdown_texts = "../../outputs/lerab-lingpa/01_markdown/texts"
 dakini_catalog = "../../outputs/lerab-lingpa/01_markdown/dakini_catalog.json"
 concordance_json = "../../outputs/lerab-lingpa/02_concordance/concordance.json"
 concordance_md = "../../outputs/lerab-lingpa/02_concordance/concordance_summary.md"
+ocr_dir = "../../outputs/lerab-lingpa/03_ocr"
+proofread_dir = "../../outputs/lerab-lingpa/04_proofread"
 editions_dir = "../../outputs/lerab-lingpa/05_editions"
+
+[witness]
+script = "uchen-woodblock"
+layout = "auto"
+volume_pattern = "Volume {num} - *"
+reprint_margin = "right"
+folio_margin = "left"
+
+[ocr]
+primary_backend = "yigdzin"
+secondary_backend = "bdrc-onnx"
+render_dpi = 300
